@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Import Suisse Fonts from CDN */
+@import url('https://fonts.cdnfonts.com/css/suisse-intl');
+
+/* Custom CSS Variables */
+:root {
+  --color-dark-gray: #272727;
+  --color-light-gray: #F5F5F5;
+  --color-stone-gray: #939393;
+  --color-dark-charcoal: #1A1A1A;
+}
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: var(--color-dark-gray);
+}
+
+/* Font Classes */
+.font-suisse {
+  font-family: 'Suisse Intl', sans-serif;
+}
+
+.font-suisseMono {
+  font-family: 'Suisse Intl Mono', monospace;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Keyframe Animations */
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes spinInfinity {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation Classes */
+.animate-slideDown {
+  animation: slideDown 0.3s ease-out;
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+
+.animate-spinInfinity {
+  animation: spinInfinity 2s linear infinite;
+}
+
+.animate-fadeUp {
+  animation: fadeUp 0.6s ease-out;
+}
